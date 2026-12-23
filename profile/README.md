@@ -17,6 +17,6 @@
 
 ## 相关专题
 
-[Unity 总目录与通用组件](https://github.com/AboutUnity) · [桌面软件与实用工具](https://github.com/AboutToy) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge)
+[Unity 总目录与通用组件](https://github.com/AboutUnity) · [桌面与实用工具](https://github.com/AboutToy) · [游戏开发实验室](https://github.com/Game-Challenge)
 
 [查看全部仓库](https://github.com/orgs/AboutGameAsset/repositories)
